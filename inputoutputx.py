@@ -1,0 +1,10 @@
+print("Enter First no:")
+No1 = int(input())
+
+
+print("Enter second no:")
+No2 = int(input())
+
+Ans = No1 + No2 
+
+print("Addition is : ",Ans)
